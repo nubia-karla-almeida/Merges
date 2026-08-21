@@ -14,6 +14,13 @@ dados$estabelecimento = factor(dados$estabelecimento, levels = c("P", "H"), labe
 # Tabelas e gráficos de distribuição de frequências das variáveis qualitativas
 
 # Medidas descritivas para variáveis quantitativas
+quantile(dados$duracao, c(0.25, 0.50, 0.75), na.rm = TRUE)
+mean(dados$duracao, na.rm = TRUE)
+sd(dados$duracao, na.rm = TRUE)
+
+quantile(dados$valor, c(0.25, 0.50, 0.75) , na.rm = TRUE)
+mean(dados$valor, na.rm = TRUE)
+sd(dados$valor, na.rm = TRUE)
 
 
 # Etapa 3: Análise inferencial na branch “analise-inferencial”
